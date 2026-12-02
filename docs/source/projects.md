@@ -60,6 +60,13 @@ Android App, Tower Defense Spiel
 - kollaborativ: Nein
 - Kontext: Privat
 
+#### [Turtuno](https://github.com/Kernimeckernkern/Turtuno)
+Python Kartenspiel über GUI. Komplett mit Turtle gemalt.
+
+- Sprache: Python
+- kollaborativ: Nein
+- Kontext: Schule
+
 #### [Animation](https://github.com/Kernimeckernkern/Animation)
 Animation und Grafiken nur mit plain HTML und CSS
     
